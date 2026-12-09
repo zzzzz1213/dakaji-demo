@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# 系统文件
+.DS_Store
+
+# 密钥：Key 只放在板子上的 /root/.minicpm_key，不要提交
+.minicpm_key
+*.key
+.env
+
+# 本地测试产物（打卡照片、录音、日志）
+checkin/
+checkin-photos/
+*.wav
+*.log
+/*.jpg
