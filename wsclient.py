@@ -24,6 +24,9 @@ import time
 import urllib.parse
 
 try:                                   # 板子上的 MaixPy 自带 numpy：音频换算快几十倍，播放才不卡
+    import warnings
+    # 板子的 numpy 第一次用 float32 时会报一条无害的 subnormal 警告，屏蔽掉免得刷屏
+    warnings.filterwarnings("ignore", message="The value of the smallest subnormal")
     import numpy as _np
 except ImportError:                    # 没有就退回纯 Python
     _np = None

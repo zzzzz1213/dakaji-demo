@@ -4,5 +4,5 @@ name[zh]: 举牌打卡机
 version: 2.0.0
 icon: ""
 author: zzzzz1213
-desc: Hold up a sign and make a V, MiniCPM-o reads your sign out loud and saves the photo
-desc[zh]: 举起牌子比个剪刀手，自动拍照，MiniCPM-o 读出牌子上的字并存进打卡墙
+desc: Make a V sign, MiniCPM-o describes the photo, greets you out loud and saves it
+desc[zh]: 比个剪刀手自动拍照，MiniCPM-o 说说看到了什么、念一句欢迎语，照片存进打卡墙

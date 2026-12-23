@@ -182,7 +182,7 @@ def countdown(img, left_ms, total_ms):
     _ring(img, cx, cy, 104, 10, image.Color.from_rgb(70, 64, 58))
     _ring(img, cx, cy, 104, 10, ACCENT, prog)
     text_center(img, cx, cy - th(n, F_HUGE) // 2 - 10, n, WHITE, F_HUGE)
-    soft_pill(img, cx, 60, "看镜头，举好牌子！", WHITE, F_MID, DARK, padx=30, h=56)
+    soft_pill(img, cx, 60, "看镜头，比个剪刀手！", WHITE, F_MID, DARK, padx=30, h=56)
 
 
 def _ring(img, cx, cy, r, thick, color, frac=1.0):
@@ -199,7 +199,7 @@ def _ring(img, cx, cy, r, thick, color, frac=1.0):
 
 def thinking(img, dots=1):
     round_rect(img, 140, 180, 360, 108, 28, DARK)
-    text_center(img, W // 2, 198, "小松果正在看你的牌子", WHITE, F_BODY)
+    text_center(img, W // 2, 198, "小松果正在看你", WHITE, F_BODY)
     for i in range(3):
         color = ACCENT if i < dots % 4 else image.Color.from_rgb(90, 84, 76)
         cx = W // 2 - 24 + i * 24
@@ -219,9 +219,9 @@ def result(img, s):
     # 第几位
     text(img, 340, 28, "第 %d 位" % s["number"], ACCENT, F_BIG)
     text_right(img, W - 28, 34, s["time"], MUTED, F_SMALL)
-    # 牌子上的字
+    # 画面描述（模型看到了什么）
     y = 92
-    lines = s["sign_lines"][:2] or ["（没看清牌子）"]
+    lines = s["sign_lines"][:2] or ["（没看清画面）"]
     for line in lines:
         text(img, 340, y, line, INK, F_BIG)
         y += 52

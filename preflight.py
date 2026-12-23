@@ -5,7 +5,7 @@
 #
 # 检查项：MaixPy 版本 / 内存 / 设备时间 / 个人 API Key + 模型连通 / 摄像头 / 喇叭
 #        / 手势模型 + 检测帧率 + 剪刀手
-# 模型读牌子准不准、多久开口，用 map_probe.py 测。
+# 模型看图准不准、多久开口，用 map_probe_duplex.py 测（4.5 用 map_probe.py）。
 import math
 import os
 import struct
@@ -85,7 +85,7 @@ if os.path.exists(HAND_MODEL):
         import hand                                    # 和打卡机用同一套找手规则（见 hand.py）
         detector = nn.HandLandmarks(model=HAND_MODEL)
 
-        print("\n>>> 接下来 6 秒，请站到实际打卡的位置（1.5 米左右），举牌子比剪刀手 <<<\n")
+        print("\n>>> 接下来 6 秒，请站到实际打卡的位置（1.5 米左右），比剪刀手 <<<\n")
         n = hands = vs = 0
         t0 = pytime.time()
         while pytime.time() - t0 < 6 and not app.need_exit():

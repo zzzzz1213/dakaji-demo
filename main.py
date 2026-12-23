@@ -1,5 +1,5 @@
-# 举牌打卡机 —— 举起手举牌比个剪刀手，倒数 3 秒自动拍照，
-# MiniCPM-o 看牌子：屏幕出卡片，再用语音念出来，照片存进今天的打卡墙。
+# 举牌打卡机 —— 比个剪刀手，倒数 3 秒自动拍照，
+# MiniCPM-o 看照片：屏幕出卡片（画面描述 + 欢迎语），再用语音念出来，照片存进今天的打卡墙。
 #
 # 在哪运行：板子。
 #     cd /root/checkin_app && python3 -u main.py
@@ -243,7 +243,7 @@ try:
             elif not S["armed"]:
                 hint = "先把手放下，再比剪刀手"
             else:
-                hint = "举起牌子，比个剪刀手"
+                hint = "比个剪刀手就能打卡"
             ui.live(frame, {"count": S["count"], "volume": host.volume, "ready": host.ready,
                             "status": host.status, "boxes": S["boxes"], "hint": hint,
                             "buttons": buttons(), "touched": S.get("touched")})
