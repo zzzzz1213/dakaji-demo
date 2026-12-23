@@ -1,4 +1,4 @@
-"""map_chat.py —— 面壁开放平台 MiniCPM-o-4.5-Realtime 的「一问一答」模式（mode=chat），最小客户端。
+"""map_chat.py —— 面壁开放平台 MiniCPM-o-5.5 的「一问一答」模式（mode=chat），最小客户端。
 
 一次调用 = 开一个会话、问一次、收完、关掉：
 
@@ -22,7 +22,7 @@ import time
 from wsclient import WebSocket, f32_b64_to_pcm16, ssl_context
 
 HOST = os.environ.get("MAP_HOST", "wss://api.modelbest.cn")
-MODEL = os.environ.get("MAP_MODEL", "MiniCPM-o-4.5-Realtime")
+MODEL = os.environ.get("MAP_MODEL", "MiniCPM-o-5.5")
 KEY_FILE = "/root/.minicpm_key"
 OUT_RATE = 24000          # 模型语音：24 kHz 单声道
 

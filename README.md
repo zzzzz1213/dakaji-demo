@@ -31,7 +31,7 @@
 
 - 一台松果CAM（MaixCAM2），已经刷好 MaixPy 固件、连上网。手部关键点模型 `/root/models/hand_landmarks.mud` 是固件自带的。
 - 一台和板子在同一网络的电脑，能 `ssh root@<设备IP>`。
-- 面壁智能开放平台的个人 API Key：在 [platform.modelbest.cn](https://platform.modelbest.cn) 注册登录后申请。
+- 面壁智能开放平台的个人 API Key：在 [platform.modelbest.cn](https://platform.modelbest.cn) 注册登录后，在控制台「API Keys」里创建。板子扫码绑定 MAP 账号后得到的设备凭证只给预装应用和 O5 Harness 用，本应用不能用它，需要单独配置这个 Key。
 - 几块手举牌，A4 纸写大字就行。
 
 ## 快速开始
@@ -163,7 +163,7 @@ python3 checkin.py && python3 gesture.py && python3 wsclient.py
 | `CHECKIN_VOLUME` | 读 `/root/.checkin_volume`，没有就 40 | 音量 0–100；屏幕上调过的音量会存进 `/root/.checkin_volume` |
 | `MAP_API_KEY` | 读 `/root/.minicpm_key` | 个人 API Key |
 | `MAP_HOST` | `wss://api.modelbest.cn` | 模型服务地址 |
-| `MAP_MODEL` | `MiniCPM-o-4.5-Realtime` | 模型名 |
+| `MAP_MODEL` | `MiniCPM-o-5.5` | 模型名（MiniCPM-o 5.5）。想用回 4.5 时可设回 `MiniCPM-o-4.5-Realtime` |
 | `CHECKIN_SPK_BACKEND` | 空（优先 aplay） | 设成 `maix` 强制用 maix Player 播放 |
 | `CHECKIN_INSECURE` | 空 | 设成 `1` 时不校验 HTTPS 证书，只在板子缺 CA 证书、本机调试时用 |
 

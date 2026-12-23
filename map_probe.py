@@ -1,4 +1,4 @@
-"""map_probe.py —— 测面壁开放平台 MiniCPM-o-4.5-Realtime 的「一问一答」模式（mode=chat）能不能撑起打卡机。
+"""map_probe.py —— 测面壁开放平台 MiniCPM-o-5.5 的「一问一答」模式（mode=chat）能不能撑起打卡机。
 
 在哪运行：板子（SSH 到设备，在打卡机目录里运行；要和 wsclient.py 放在同一个文件夹）
 前置：个人 API Key（platform.modelbest.cn 申请），放进 /root/.minicpm_key，或环境变量 MAP_API_KEY
@@ -30,7 +30,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from wsclient import WebSocket, ssl_context, f32_b64_to_pcm16, volume_gain   # 复用打卡机里现成的 WebSocket 客户端
 
 HOST = os.environ.get("MAP_HOST", "wss://api.modelbest.cn")
-MODEL = os.environ.get("MAP_MODEL", "MiniCPM-o-4.5-Realtime")
+MODEL = os.environ.get("MAP_MODEL", "MiniCPM-o-5.5")
 URL = "%s/v1/realtime?mode=chat&model=%s" % (HOST, MODEL)
 KEY_FILE = "/root/.minicpm_key"
 OUT_RATE = 24000
